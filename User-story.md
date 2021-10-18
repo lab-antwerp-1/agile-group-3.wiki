@@ -26,6 +26,10 @@ As a user, I want to have documentation and guideline on how to use.
 
 As a user, I want to have information on supported languages and technologies.
 
+As a user, I want links to all social media channels and Github for Loruki
+
+
+
 
 
 

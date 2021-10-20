@@ -1,4 +1,6 @@
-- Loruki
+# Loruki
+
+## Development Strategy
 
 <--sanne-->
   - As a user I want the website up and running

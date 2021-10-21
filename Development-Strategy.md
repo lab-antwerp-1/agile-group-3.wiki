@@ -3,18 +3,19 @@
 ## Development Strategy
 
 <--sanne-->
-  - As a user I want the website up and running
 
+### Interface: Site online and logo
+  > "As a user I want the website up and running"
 
+- Site online
+    - [ ] HTML: Check and make sure the site is live and check for potential bugs
+    
+ > "As a user I want to see the nice logo of the website"
 
- html: make sure it is live and run checkups for potential bugs
-
-  - As a user I want to see the nice logo of the website
-
-
-html: add H1 class for logo
-
-css: h1,h2 { font-weight: 300; line-height: 1,2; margin: 10px 0;}  
+- logo
+    - [ ] HTML: add H1 class for logo
+    - [ ] CSS:  h1,h2 { font-weight: 300; line-height: 1,2; margin: 10px 0;}
+ 
 <--sanne-->
 ***
 

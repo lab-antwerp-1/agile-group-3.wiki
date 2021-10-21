@@ -64,7 +64,7 @@
   - [ ] CSS: btn and btn-primary to style the button
 <!-- Showcase include form section strategy end --by Alina-- -->
 
-### Interface: Showcase include form section
+### Interface: Stats section
 > As a user I want to see ciphers of progress
 
 - stats section-content

@@ -16,7 +16,7 @@
     - [ ] HTML: add H1 class for logo
     - [ ] CSS:  h1,h2 { font-weight: 300; line-height: 1,2; margin: 10px 0;}
  
-> <`Sanne` 
+> `Sanne`>
 ***
 
 > <`Tahmina`
@@ -40,8 +40,9 @@
    - [ ] CSS: class to style the showcase
    - [ ] CSS: grid
 
-
 > `Tahmina`>
+
+***
 
   - As a user, I want a Read More Button
   - As a user I want a form to request a demo

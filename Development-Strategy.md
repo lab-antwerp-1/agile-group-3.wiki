@@ -25,20 +25,20 @@
   > "As a user, I want to have a navigation bar containing Home, Features, and Docs"
 
 - logo and navbar links
-    - [ ] HTML: add a logo in H1
-    - [ ] HTML: one `ul` and 3 `li` for the navigations 
-    - [ ] HTML: link `a` to hyperlink the pages
-    - [ ] CSS: class `navbar` to style the navigations links
-    - [ ] CSS: class `logo` to style the logo
-    - [ ] CSS: class `container` to style all the header part
+    - [ ] HTML: add a logo
+    - [ ] HTML: add navigation list. 
+    - [ ] HTML: connect navigation to other pages
+    - [ ] CSS: class to style the navigations links
+    - [ ] CSS: class to position the logo
+    
 ### Interface: Showcase text
   > "As a user, I want a short intro to the website"
    
 - Showcase  text
-   - [ ] HTML: `h1` title of the text
-   - [ ] HTML: `p` the body of the text
+   - [ ] HTML: title of the text
+   - [ ] HTML: the body of the text
    - [ ] CSS: class to style the showcase
-   - [ ] CSS: grid
+   
 
 > `Tahmina`>
 

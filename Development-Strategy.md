@@ -4,15 +4,15 @@
 
 > <`Sanne` 
 
-### Interface: Site online and logo
+### Interface: Site online 
   > "As a user I want the website up and running"
 
-- Site online
     - [ ] HTML: Check and make sure the site is live and check for potential bugs
     
- > "As a user I want to see the nice logo of the website"
+### Interface: Logo 
+> "As a user I want to see the nice logo of the website"
 
-- logo
+- Logo
     - [ ] HTML: add H1 class for logo
     - [ ] CSS:  h1,h2 
  

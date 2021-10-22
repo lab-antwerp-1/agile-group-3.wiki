@@ -21,11 +21,11 @@
 
 > <`Tahmina`
 
-### Interface: Site navigation and logo
+### Interface: Site navigation
   > "As a user, I want to have a navigation bar containing Home, Features, and Docs"
 
-- logo and navbar links
-    - [ ] HTML: add a logo
+- navbar links
+    
     - [ ] HTML: add navigation list. 
     - [ ] HTML: connect navigation to other pages
     - [ ] CSS: class to style the navigations links
